@@ -1,0 +1,31 @@
+---
+title: AI Master
+description: One lesson a day to master AI adoption and daily AI usage at work.
+template: splash
+hero:
+  tagline: One lesson a day. From how LLMs work to leading AI adoption on your team.
+  actions:
+    - text: Start lesson 1
+      link: lessons/001-how-llms-work/
+      icon: right-arrow
+    - text: See the curriculum
+      link: curriculum/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+  <Card title="Explanation" icon="open-book">
+    The idea, in plain words, and why it matters for your job.
+  </Card>
+  <Card title="Tutorial" icon="laptop">
+    Hands-on steps you can follow in 20 to 40 minutes.
+  </Card>
+  <Card title="Examples" icon="seti:json">
+    Real prompts, code and workflows you can copy.
+  </Card>
+  <Card title="Practice" icon="approve-check">
+    A short task to lock it in, plus a takeaway.
+  </Card>
+</CardGrid>
